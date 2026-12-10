@@ -178,4 +178,4 @@ Le module n'évalue aucune chance de succès, ne produit aucun score et ne quali
 
 ## À propos de Lexio
 
-[Lexio](https://lexio.rent) est un logiciel de location de voiture et d'utilitaire pour les loueurs professionnels : planning, contrats, état des lieux photo, facturation. Essai gratuit de 14 jours, sans carte bancaire.
+[Lexio](https://lexio.rent) est un logiciel de location de voiture et d'utilitaire pour les loueurs professionnels : planning, contrats, état des lieux photo, facturation. Essai gratuit de 14 jours : carte bancaire demandée à l'inscription, aucun débit pendant l'essai.
